@@ -175,13 +175,75 @@ button,.cta,.views-badge,.contact-popover,.contact-actions button,.deck .play,.r
 @media(max-width:560px){#more-works{grid-template-columns:1fr}}
 </style><section class="ew-intro" aria-labelledby="ew-title"><div><h1 id="ew-title"><span>Надежный монтаж</span><span class="headline-line">для авторов,</span><span class="headline-line">которые растут</span></h1><p>Монтаж, вступления и моушен-графика в After Effects и Premiere Pro — в срок и без вечных правок.</p><a class="project-link" href="#project">Обсудить проект <b class="ew-arrow" aria-hidden="true">→</b></a><div class="ew-experience"><span><b>1+</b> год работы</span><span><b>100+</b> работ</span></div></div><div class="ew-proof"><figure><figcaption><img class="ew-avatar" width="44" height="44" alt="" src="https://yt3.googleusercontent.com/SE3rgt7ALviqOx29oqMWnU-LtgNo1qws6iBuplbrItpyhCDRqBk1Uy9PsrHrp5OAv4iX96cS=s160-c-k-c0x00ffffff-no-rj">Минори</figcaption><blockquote>«Это самый пиздатый монтаж который я видел в жизни братан, просто руки целовал.»</blockquote></figure><figure><figcaption><img class="ew-avatar" width="44" height="44" alt="" src="https://yt3.googleusercontent.com/oJtvBFft2zBX4rKhqIj3_h0szOd68va-SsiJZTT5OjnJVXWbJgOtk7cz0XL6HT02gcFG7xX_FOg=s160-c-k-c0x00ffffff-no-rj">onmyway</figcaption><blockquote>«благодарю, круто получилось»</blockquote></figure></div></section>
 <main id="work"></main><section id="trust"><h2>Мне доверяют</h2><div class="rail"></div><div><button id="backClient" aria-label="Предыдущий автор">←</button> <small id="reviewCount" aria-live="polite"></small> <button id="nextClient" aria-label="Следующий автор">→</button></div></section><footer id="project"><div class="project-card"><strong>Отвечаю в течение дня</strong><h2>Расскажите про ролик — соберу под вашу задачу</h2><p>Напишите, что нужно смонтировать и к какому сроку. Пришлю примеры под вашу нишу и назову стоимость.</p><a class="project-link" href="https://t.me/endlesswave7" target="_blank" rel="noopener">Написать в Telegram</a></div></footer>
-<dialog aria-label="Просмотр видео"><button class="expand-reel" aria-label="Увеличить ролик" aria-pressed="false">⤢</button><button class="close" aria-label="Закрыть">×</button><div class="viewer"><aside></aside><video controls playsinline></video><div class="cinema"><button class="wing previous" aria-label="Предыдущий горизонтальный ролик"></button><button class="wing following" aria-label="Следующий горизонтальный ролик"></button><div id="yt"></div></div><button class="reel-peek" aria-label="Открыть следующий ролик"><img class="peek" alt=""></button></div><div><button class="prev" aria-label="Назад">←</button> <small class="count"></small> <button class="next" aria-label="Вперёд">→</button></div><a id="direct">Открыть видео ↗</a></dialog>
-<script>const $=s=>document.querySelector(s),base='https://endlesswavee.ru/',dialog=$('dialog'),video=$('dialog video');const creators=[['JayS Jameson','jays','YouTube · 338 тыс.','https://youtube.com/@JaySJameson'],['Святослав Коненков','svyat','YouTube · 40 тыс.','https://youtube.com/@SvyatoslavKonenkov'],['gleb_spiridonov','gleb','Instagram · 11,5 тыс.','https://instagram.com/gleb_spiridonov/'],['ocean of lights','ocean','YouTube · 5 тыс.','https://youtube.com/@oceanoflightss'],['oxy','oxy','YouTube · 385','https://youtube.com/@oxymajestic']];
+<dialog aria-label="Просмотр видео"><button class="expand-reel" aria-label="Увеличить ролик" aria-pressed="false">⤢</button><button class="close" aria-label="Закрыть">×</button><div class="viewer"><aside></aside><video controls playsinline></video><div class="cinema"><button class="wing previous" aria-label="Предыдущий горизонтальный ролик"></button><button class="wing following" aria-label="Следующий горизонтальный ролик"></button><div id="yt"></div></div><button class="reel-peek" aria-label="Открыть следующий ролик"><img class="peek" alt=""></button></div><div><button class="prev" aria-label="Назад">←</button> <small class="count"></small> <button class="next" aria-label="Вперёд">→</button></div></dialog>
+<style>
+#work .showcase .desc blockquote{margin:12px 0;color:#b9bbc3;font:400 clamp(16px,1.3vw,20px)/1.6 system-ui;text-align:left}
+#work .showcase .desc::before{text-align:left}
+#work .showcase:not(.wide) .reel-copy::before{display:block;width:100%;text-align:center}
+#work .showcase .desc small{display:inline-block;margin-right:10px}
+.cover-count{position:absolute;bottom:12px;left:12px;padding:5px 12px;background:#151518df;border:1px solid #ffffff36;border-radius:20px;color:white;font:600 13px system-ui;pointer-events:none}
+@media(min-width:801px){#work .showcase .scene{display:grid;width:min(950px,84vw);grid-template-columns:1fr 1fr;gap:6%;align-items:center}#work .showcase .desc{width:100%;text-align:left}#work .showcase.wide .deck{width:84%}#work .showcase:not(.wide) .deck{width:min(27vh,255px)}}
+</style><style>
+#work .showcase.wide .desc blockquote::before{content:none}
+#work .showcase.wide .desc::before{text-align:center}
+.horizontal .film-cover{width:100%;aspect-ratio:16/9;display:grid;place-items:center;background:#171820 center/cover no-repeat;border-radius:20px;color:white;font-size:clamp(22px,3vw,44px);text-shadow:0 2px 10px #000;cursor:pointer}
+.horizontal .wing.previous{display:none}
+.horizontal .wing.following{width:100%;transform:translateX(15%) rotate(5deg) scale(.93)}
+@media(hover:hover) and (prefers-reduced-motion:no-preference){
+#work .showcase .deck,#work .showcase .deck img{transition:transform .35s cubic-bezier(.22,.8,.25,1)}
+#work .showcase .deck:hover{transform:scale(1.035)}
+#work .showcase .deck:hover .back{transform:translate(19%,0) rotate(8deg) scale(.94)}
+#work .showcase .deck:hover .rear{transform:translate(33%,2%) rotate(13deg) scale(.86)}
+}
+</style><style>
+#work .showcase .desc blockquote,dialog .viewer aside blockquote{font-family:-apple-system,BlinkMacSystemFont,"Helvetica Neue",sans-serif;font-weight:350;font-size:clamp(16px,1.22vw,21px);line-height:1.68;color:#bec0c8;letter-spacing:0}
+#work .showcase .desc .views-badge,dialog .viewer aside .views-badge{display:inline-flex;width:fit-content;margin:.65em .3em;padding:.35em .85em;font-weight:450;border-radius:99px}
+dialog.horizontal #yt video{display:block;width:100%;height:auto;max-height:76vh;aspect-ratio:16/9;object-fit:contain;grid-column:auto;border-radius:20px;background:#090a0d}
+</style><style>.case-byline{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-top:12px}.case-byline small,.case-byline .views-badge{margin:0!important}</style><style>
+#work .showcase{box-sizing:border-box;min-height:100svh;height:auto;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:clamp(22px,3.8vh,42px);padding:clamp(58px,9vh,112px) 5vw 5vh}
+#work .showcase h2{width:max-content;max-width:100%;margin:0 auto;text-align:left;color:#f2f2f4;font:770 clamp(32px,2.95vw,62px)/1.08 system-ui;letter-spacing:-.043em}
+#work .showcase h2::after{content:":"}
+#work .showcase .scene{display:grid;width:min(51vw,1020px);grid-template-columns:55% 31%;justify-content:space-between;align-items:center;gap:0;padding:0;margin:0 auto}
+#work .showcase.wide .scene{width:min(66vw,1200px);grid-template-columns:42% 49%}
+#work .showcase .scene .desc{width:100%;max-width:none;text-align:left;margin:0}
+#work .showcase .scene .desc::before{content:'“';display:block;text-align:left;font:700 clamp(46px,4vw,82px)/.7 Georgia;color:#ffffff34;margin:0}
+#work .showcase .scene .desc blockquote{margin:8px 0 18px;font:350 clamp(15px,1.08vw,23px)/1.59 -apple-system,BlinkMacSystemFont,"Helvetica Neue",sans-serif;letter-spacing:-.01em;color:#acadb2}
+#work .showcase .case-byline{flex-direction:row-reverse;justify-content:flex-end;align-items:center;gap:12px}
+#work .showcase .case-byline small{font:500 clamp(13px,.98vw,19px)/1.3 system-ui;letter-spacing:0;color:#e5e5e8}
+#work .showcase .case-byline .views-badge{font:400 clamp(12px,.9vw,18px)/1.2 system-ui}
+#work .showcase .scene .deck{width:100%;margin:0;left:0}
+#work .deck .back{transform:translate(12%,1%) rotate(5deg) scale(.94)}
+#work .deck .rear{transform:translate(14%,2%) rotate(6deg) scale(.88)}
+#work .deck .play{display:inline-grid;place-items:center;width:clamp(56px,5vw,100px);height:auto;aspect-ratio:1;border-radius:50%;background:#27272c70;border:1px solid #ffffff55;backdrop-filter:blur(10px);color:white}
+#work .section-contact{margin:0;text-align:center}
+@media(max-width:800px){#work .showcase{padding:52px 7vw;gap:26px}#work .showcase .scene,#work .showcase.wide .scene{width:min(100%,520px);grid-template-columns:1fr;gap:26px}#work .showcase .scene .deck{width:min(45vw,205px);margin:auto}#work .showcase.wide .scene .deck{width:82%}#work .showcase .scene .desc{width:min(100%,40ch);margin:auto}}
+</style><style>
+@supports (view-transition-name:portfolio-slide){
+ :root:has(dialog[open]){view-transition-name:none}
+ ::view-transition{pointer-events:none}
+ ::view-transition-group(portfolio-slide){animation-duration:360ms;animation-timing-function:cubic-bezier(.33,0,.2,1)}
+ ::view-transition-old(portfolio-slide){animation:portfolio-out 360ms ease-in-out both}
+ ::view-transition-new(portfolio-slide){animation:portfolio-in 360ms ease-in-out both}
+ @keyframes portfolio-out{to{opacity:0;transform:translateX(calc(-1 * var(--slide-offset)))}}
+ @keyframes portfolio-in{from{opacity:0;transform:translateX(var(--slide-offset))}}
+}
+</style><style>
+@media(min-width:801px) and (max-width:1280px){#work .showcase .scene{width:min(78vw,850px)}#work .showcase.wide .scene{width:min(82vw,1020px)}}
+@media(max-width:800px){
+ #work .showcase{min-height:auto;padding:clamp(44px,9vw,70px) max(6vw,env(safe-area-inset-left));gap:26px}
+ #work .showcase h2{max-width:100%;font-size:clamp(26px,7vw,42px)}
+ #work .showcase .scene .desc blockquote{font-size:16px;line-height:1.55}
+ dialog[open]{overscroll-behavior:contain;overflow-y:auto;max-height:100dvh}
+ .viewer aside{overflow-wrap:anywhere}
+ dialog .next,dialog .prev,dialog .close,.contact-trigger{min-width:44px;min-height:44px}
+}
+@media(pointer:coarse){#work .showcase .deck:hover{transform:none}}
+</style><script>const $=s=>document.querySelector(s),base='https://endlesswavee.ru/',dialog=$('dialog'),video=$('dialog video');const creators=[['JayS Jameson','jays','YouTube · 338 тыс.','https://youtube.com/@JaySJameson'],['Святослав Коненков','svyat','YouTube · 40 тыс.','https://youtube.com/@SvyatoslavKonenkov'],['gleb_spiridonov','gleb','Instagram · 11,5 тыс.','https://instagram.com/gleb_spiridonov/'],['ocean of lights','ocean','YouTube · 5 тыс.','https://youtube.com/@oceanoflightss'],['oxy','oxy','YouTube · 385','https://youtube.com/@oxymajestic']];
 const quotes=['Работает быстро и качественно. За эти деньги найти кого-то лучше непросто.','По ролику всё супер, в оговоренные сроки, все правки были внесены точно как хотел.','Выполнял работы в срок, замечания по видео исполнялись оперативно.','У Яна всё прекрасно с красивой графикой, всегда соблюдает и даже опережает дедлайны, при этом не приходится вносить правки.','Ян отличный монтажёр. За эти же деньги найти кого-то лучше будет непросто.'];
 
-const vertical=Array.from({length:4},(_,i)=>({name:['Reels','TikTok','Reels','Instagram'][i],poster:base+'media/v'+(i+1)+'.jpg',url:base+'media/v'+(i+1)+'.mp4'}));
+const vertical=[0,2,3].map(i=>({name:['Reels','TikTok','Reels','Instagram'][i],poster:base+'media/v'+(i+1)+'.jpg',url:base+'media/v'+(i+1)+'.mp4'}));
 const wide=[
- ['KsSgzbSuRwU','Ролик 1'],['J_y0U4VCPGg','onmyway',20],['8ja_GYcOngg','Ролик 3',8],['byMmm87cAmM','oxy'],['fPA9iJY-Xvw','Ролик 5'],['ifaDH_38jEk','Ролик 6'],['YNmgImR5u8Q','Святослав Коненков'],['14a56c22f07a744247c08cea880ad982','JayS Jameson · Росомаха']
+ ['minori','Минори · интро Dota'],['J_y0U4VCPGg','onmyway',20],['8ja_GYcOngg','Ролик 3',8],['byMmm87cAmM','oxy'],['fPA9iJY-Xvw','Ролик 5'],['ifaDH_38jEk','Ролик 6'],['YNmgImR5u8Q','Святослав Коненков'],['14a56c22f07a744247c08cea880ad982','JayS Jameson · Росомаха']
 ];
 const work=$('#work');
 work.innerHTML='<section class="showcase"><h2>Вертикальные<br>ролики</h2><div class="scene"><div class="desc reel-copy"><p>Вырезаю паузы, подбираю темп под голос и выделяю ключевые фразы субтитрами. Графику добавляю там, где она помогает раскрыть мысль.</p></div><div class="deck"><img class="rear" alt=""><img class="back" alt=""><img class="front" alt=""><button aria-label="Смотреть ролик"><span class="play">▶</span></button></div></div></section><section class="showcase wide"><h2>Горизонтальные<br>ролики</h2><div class="scene"><div class="desc"></div><div class="deck"><img class="rear" alt=""><img class="back" alt=""><img class="front" alt=""><button aria-label="Смотреть горизонтальные ролики"><span class="play">▶</span></button></div></div></section>';
@@ -189,7 +251,7 @@ function reviewBlock(parent,text,name,url){const quote=document.createElement('b
 $('.wide .desc').innerHTML='<p>Горизонтальные ролики — монтаж и моушн-дизайн</p>';
 let pos=0, landscapeIndex=0, verticalMode=false;
 function refresh(){
- const slides=verticalMode?vertical:landscape;
+ const slides=verticalMode?vertical:orderedLandscape;
  const index=verticalMode?pos:landscapeIndex;
  const deck=document.querySelectorAll('.deck')[verticalMode?0:1];
  for(const [selector,offset] of [['.front',0],['.back',1]]){
@@ -199,42 +261,95 @@ function refresh(){
  const rear=deck.querySelector('.rear'), rearSlide=slides[(index+2)%slides.length];rear.hidden=!rearSlide.poster;if(rearSlide.poster)rear.src=rearSlide.poster;
  if(!verticalMode){for(const [selector,step] of [['.previous',-1],['.following',1]]){const wing=document.querySelector('.wing'+selector),neighbor=slides[(index+step+slides.length)%slides.length];wing.style.backgroundImage=neighbor.poster?'url('+neighbor.poster+')':'none';wing.textContent=neighbor.poster?'':neighbor.name;wing.onclick=()=>move(step)}}
  deck.classList.toggle('rut-cover',!slides[index].poster);
+ const views=renderCase(deck.parentElement.querySelector('.desc'),verticalMode,index);
+ let badge=deck.querySelector('.cover-count');
+ if(!badge){badge=document.createElement('span');badge.className='cover-count';deck.append(badge)}
+ badge.hidden=!views||views==='Нет данных';badge.textContent='▶ '+views;
  $('.count').textContent=(index+1)+' / '+slides.length;
 }
 function reset(){video.pause();video.removeAttribute('src');video.load();$('#yt').replaceChildren()}
-function openItem(v,embed){reset();verticalMode=!embed;dialog.classList.toggle('horizontal',!!embed);video.hidden=!!embed;$('#yt').hidden=!embed;$('#direct').href=v.url;$('aside').textContent=v.name;if(embed){const meta=horizontalMeta[landscapeIndex];const panel=$('aside');if(horizontalReviews[landscapeIndex])reviewBlock(panel,horizontalReviews[landscapeIndex],horizontalAuthors[landscapeIndex][0],horizontalAuthors[landscapeIndex][1]);else if(meta.author!==null)reviewBlock(panel,quotes[meta.author],horizontalAuthors[landscapeIndex][0],horizontalAuthors[landscapeIndex][1]);else panel.textContent=v.name; if(meta.views){const badge=document.createElement('span');badge.className='views-badge';badge.textContent='▶ '+meta.views+' просмотров';panel.append(badge);}}if(!embed){reviewBlock($('aside'),pos===2?'Быстро схватывает ключевые идеи и стиль. Отлично работает с саунд дизайном, музыку подбирает в тему. Быстро обрабатывает средней по сложности задачи, на контакт идет легко, в общении комфортно, искренне рекомендую.':$('.reel-copy p').textContent,pos===2?'Отзыв заказчика':'Ян · монтаж');if(pos===2||pos===3){const badge=document.createElement('span');badge.className='views-badge';badge.textContent=pos===2?'▶ 50К просмотров':'▶ 97К просмотров';$('aside').append(badge)};$('.peek').src=vertical[(pos+1)%vertical.length].poster}if(!dialog.open){dialog.showModal();if(!reduced())dialog.animate([{opacity:0,transform:"scale(.985)"},{opacity:1,transform:"none"}],{duration:350,easing:ease});}
-if(embed){const frame=document.createElement('iframe');frame.title=v.name;frame.src=embed+(embed.includes('youtube.com')?'&enablejsapi=1':'');if(embed.includes('youtube.com')){const sendVolume=()=>frame.contentWindow?.postMessage(JSON.stringify({event:'command',func:'setVolume',args:[44]}),'https://www.youtube.com');frame.addEventListener('load',()=>{sendVolume();setTimeout(sendVolume,500);setTimeout(sendVolume,1500);});}frame.allow='autoplay; fullscreen; picture-in-picture';frame.allowFullscreen=true;$('#yt').append(frame)}else{video.src=v.url;video.poster=v.poster;video.volume=.44;video.muted=false;video.play().catch(()=>{});$('.count').textContent=(pos+1)+' / 4'}}
+function openItem(v,embed){reset();verticalMode=!embed;dialog.classList.toggle('horizontal',!!embed);video.hidden=!!embed;$('#yt').hidden=!embed;$('aside').textContent=v.name;renderCase($('aside'),!embed,embed?landscapeIndex:pos);if(!embed)$('.peek').src=vertical[(pos+1)%vertical.length].poster;if(!dialog.open){dialog.showModal();if(!reduced())dialog.animate([{opacity:0,transform:"scale(.985)"},{opacity:1,transform:"none"}],{duration:350,easing:ease});}
+if(embed){
+ const cover=document.createElement('button');
+ cover.className='film-cover';
+ cover.setAttribute('aria-label','Смотреть: '+v.name);
+ if(v.poster)cover.style.backgroundImage='url('+v.poster+')';
+ cover.textContent=v.poster?'▶':'▶ '+v.name;
+ cover.onclick=()=>{
+  if(embed==='minori.mp4'){
+   const player=document.createElement('video');
+   player.controls=true;player.playsInline=true;player.volume=.44;
+   player.src=v.url;player.poster=v.poster;
+   $('#yt').replaceChildren(player);player.play().catch(()=>{});return;
+  }
+  const frame=document.createElement('iframe');frame.title=v.name;frame.referrerPolicy='strict-origin-when-cross-origin';frame.src=embed+(embed.includes('youtube.com')?'&enablejsapi=1':'');if(embed.includes('youtube.com')){const sendVolume=()=>frame.contentWindow?.postMessage(JSON.stringify({event:'command',func:'setVolume',args:[44]}),'https://www.youtube.com');frame.addEventListener('load',()=>{sendVolume();setTimeout(sendVolume,500);setTimeout(sendVolume,1500);});}frame.allow='autoplay; fullscreen; picture-in-picture';frame.allowFullscreen=true;$('#yt').replaceChildren(frame)
+ };
+ $('#yt').replaceChildren(cover);
+}else{video.src=v.url;video.poster=v.poster;video.volume=.44;video.muted=false;video.play().catch(()=>{});$('.count').textContent=(pos+1)+' / '+vertical.length}}
 const horizontalReviews={"0": "Это самый пиздатый монтаж который я видел в жизни братан, просто руки целовал.", "1": "благодарю, круто получилось", "2": "супер", "4": "Работает быстро и качественно. За эти деньги найти кого-то лучше непросто", "5": "Один из самых ответственных монтажёров, которых я встречал"};
 const horizontalAuthors=[['Минори','https://www.youtube.com/@minoriyyy'],['onmyway','https://www.youtube.com/@onmywaay'],['onmyway','https://www.youtube.com/@onmywaay'],[creators[4][0],creators[4][3]],[creators[4][0],creators[4][3]],[creators[4][0],creators[4][3]],[creators[1][0],creators[1][3]],[creators[0][0],creators[0][3]]];
-const horizontalMeta=[{author:null,views:'4,2 тыс.'},{author:null,views:'289 тыс.'},{author:null,views:'54 тыс.'},{author:4,views:'2,1 тыс.'},{author:null,views:'5,1 тыс.'},{author:null,views:'4,3 тыс.'},{author:1,views:'4,7 тыс.'},{author:0,views:'500'}];
-const landscape=wide.map(([id,name,start=0],i)=>i===7
+const horizontalMeta=[{author:null,views:'5К'},{author:null,views:'289 тыс.'},{author:null,views:'54 тыс.'},{author:4,views:'2,1 тыс.'},{author:null,views:'5,1 тыс.'},{author:null,views:'4,3 тыс.'},{author:1,views:'4,7 тыс.'},{author:0,views:'500'}];
+const landscape=wide.map(([id,name,start=0],i)=>i===0 ? {name,poster:'minori.jpg',url:'minori.mp4',embed:'minori.mp4'} : i===7
  ?{name,poster:null,url:'https://rutube.ru/video/'+id+'/',embed:'https://rutube.ru/play/embed/'+id}
  :{name,poster:'https://i.ytimg.com/vi/'+id+'/hqdefault.jpg',url:'https://youtu.be/'+id+'?t='+start,embed:'https://www.youtube.com/embed/'+id+'?autoplay=1&start='+start});
+const caseNotes = [
+  [1, "Смонтировал получасовой выпуск «Влюбил в себя стримершу за 7 дней».", "Ян отличный монтажёр. Работает быстро и качественно. За эти же деньги найти кого-то лучше будет непросто, если вообще возможно. Если нужен монтаж — советую обращаться к нему."],
+  [0, "Монтаж для канала Минори.", "Мне нравится) У яна всё прекрасно с красивой графикой, всегда соблюдает и даже опережает дедлайны, при этом не приходится вносить правки."],
+  [4, "Один из моих выпусков для Oxy.", "Один из самых ответственных монтажёров, которых я встречал. Работу делает всегда вовремя и очень качественно, все нюансы ТЗ соблюдает, по возможности много добавляет от себя благодаря большой насмотренности."]
+];
+
+const order=[1,0,2,3,4,5,6,7];
+const reelPitch='Мне понравилось, что Ян сразу начал с самой интересной фразы. Убрал паузы, но оставил мою манеру говорить. Даже без звука по субтитрам всё понятно.';
+const reelNotes=[
+ {views:'103К',author:'Заказчик рилса',text:reelPitch},
+ {views:'50К',author:'Заказчик рилса',text:'Быстро схватывает ключевые идеи и стиль. Отлично работает с саунд дизайном, музыку подбирает в тему. Быстро обрабатывает средней по сложности задачи, на контакт идет легко, в общении комфортно, искренне рекомендую.'},
+ {views:'97К',author:creators[2][0],url:creators[2][3],text:quotes[2]}
+];
+function renderCase(panel, verticalCase, index){
+ const source=order[index];
+ const reel=reelNotes[index];
+ const [name,url]=verticalCase?[reel.author,reel.url]:horizontalAuthors[source];
+ const text=verticalCase?reel.text:(caseNotes.find(row=>row[0]===source)?.[2]||horizontalReviews[source]||quotes[horizontalMeta[source].author]);
+ const views=verticalCase?reel.views:horizontalMeta[source].views;
+ reviewBlock(panel,text,name,url);
+ const meta=document.createElement('div'),badge=document.createElement('span');
+ meta.className='case-byline';badge.className='views-badge';
+ badge.textContent=views==='Нет данных'?'Просмотры уточняются':views+' просмотров';
+ meta.append(badge,panel.querySelector('small'));panel.append(meta);
+ return views;
+}
+const orderedLandscape=order.map(i=>landscape[i]);
 function displayCurrent(){
- const item=verticalMode?vertical[pos]:landscape[landscapeIndex];
+ const item=verticalMode?vertical[pos]:orderedLandscape[landscapeIndex];
  openItem(item,item.embed);
  refresh();
 }
 const ease='cubic-bezier(.22,.8,.25,1)',reduced=()=>matchMedia('(prefers-reduced-motion: reduce)').matches;
 let moving=false,closing=false;
 async function move(d){
- if(!dialog.open||moving||closing)return;
- moving=true;const viewer=$('.viewer');let ghost=null;
- try{
- if(!reduced()){
- const r=viewer.getBoundingClientRect();ghost=viewer.cloneNode(true);ghost.removeAttribute('id');ghost.setAttribute('aria-hidden','true');ghost.inert=true;
- ghost.querySelectorAll('[id]').forEach(n=>n.removeAttribute('id'));
- const gv=ghost.querySelector('video');if(gv){if(verticalMode){const canvas=document.createElement('canvas');canvas.width=video.videoWidth||360;canvas.height=video.videoHeight||640;try{canvas.getContext('2d').drawImage(video,0,0,canvas.width,canvas.height)}catch{}canvas.style.cssText='width:100%;aspect-ratio:9/16;object-fit:contain;grid-column:2;border-radius:18px';gv.replaceWith(canvas)}else gv.remove()}
- ghost.querySelectorAll('iframe').forEach(f=>{const im=document.createElement('div');const item=landscape[landscapeIndex];im.style.cssText='width:100%;aspect-ratio:16/9;border-radius:20px;background:#15161b center/cover no-repeat';if(item.poster)im.style.backgroundImage='url('+item.poster+')';f.replaceWith(im)});
- Object.assign(ghost.style,{position:'fixed',left:r.left+'px',top:r.top+'px',width:r.width+'px',height:r.height+'px',margin:'0',pointerEvents:'none',zIndex:'3'});dialog.append(ghost);
+ if(!dialog.open || moving || closing)return;
+ moving=true;
+ const viewer=dialog.querySelector('.viewer');
+ function advance(){
+  if(!dialog.open || closing)return;
+  if(verticalMode)pos=(pos+d+vertical.length)%vertical.length;
+  else landscapeIndex=(landscapeIndex+d+orderedLandscape.length)%orderedLandscape.length;
+  displayCurrent();
  }
- if(verticalMode)pos=(pos+d+vertical.length)%vertical.length;else landscapeIndex=(landscapeIndex+d+landscape.length)%landscape.length;
- displayCurrent();
- if(ghost){const distance=Math.min(innerWidth*.48,Math.max(180,viewer.getBoundingClientRect().width*.48));const timing={duration:620,easing:'cubic-bezier(.22,.75,.2,1)'};
- const outgoing=ghost.animate([{transform:'translateX(0) scale(1)',opacity:1},{transform:`translateX(${-d*distance}px) scale(.78)`,opacity:.15}],timing);
- const incoming=viewer.animate([{transform:`translateX(${d*distance}px) scale(.78)`,opacity:.25},{transform:'translateX(0) scale(1)',opacity:1}],timing);
- await Promise.allSettled([outgoing.finished,incoming.finished]);}
- }finally{ghost?.remove();moving=false;}
+ try{
+  if(reduced()){advance();return}
+  if(document.startViewTransition){
+   viewer.style.viewTransitionName='portfolio-slide';
+   document.documentElement.style.setProperty('--slide-offset',(d*10)+'px');
+   await document.startViewTransition(advance).finished;
+  }else{
+   const fade=viewer.animate([{opacity:1},{opacity:.12}],{duration:150,easing:'ease-in',fill:'forwards'});
+   await fade.finished;
+   advance();
+   fade.cancel();
+   await viewer.animate([{opacity:.12,transform:'translateX('+d*8+'px)'},{opacity:1,transform:'none'}],{duration:240,easing:'ease-out'}).finished;
+  }
+ }finally{viewer.style.removeProperty('view-transition-name');moving=false}
 }
 async function closeSmooth(){if(closing||!dialog.open)return;closing=true;video.pause();if(!reduced())await dialog.animate([{opacity:1,transform:'none'},{opacity:0,transform:'scale(.985)'}],{duration:240,easing:'ease-in'}).finished.catch(()=>{});dialog.close();closing=false;}
 dialog.addEventListener('cancel',e=>{e.preventDefault();closeSmooth()});
@@ -270,81 +385,18 @@ for(const btn of document.querySelectorAll('.copy-nick'))btn.onclick=async()=>{t
 const copy=$('.reel-copy');if('IntersectionObserver' in window){const obs=new IntersectionObserver(entries=>{if(entries[0].isIntersecting){copy.classList.add('appeared');obs.disconnect()}},{threshold:.25});obs.observe(copy)}
 
 const previewDeck=document.querySelector('.showcase:not(.wide) .deck');
-const preview=document.createElement('video');preview.className='live-preview';preview.muted=true;preview.defaultMuted=true;preview.loop=true;preview.playsInline=true;preview.preload='metadata';preview.setAttribute('aria-hidden','true');previewDeck.insertBefore(preview,previewDeck.querySelector('button'));
-let visible=true, hovering=false;function syncPreview(){const src=vertical[pos].url;if(preview.getAttribute('src')!==src){preview.src=src;preview.poster=vertical[pos].poster}if(visible&&!hovering&&!dialog.open&&!document.hidden&&!matchMedia('(prefers-reduced-motion: reduce)').matches)preview.play().catch(()=>{});else preview.pause()}
+const preview=document.createElement('video');preview.className='live-preview';preview.muted=true;preview.defaultMuted=true;preview.loop=true;preview.playsInline=true;preview.preload='none';preview.setAttribute('aria-hidden','true');preview.poster=vertical[0].poster;previewDeck.insertBefore(preview,previewDeck.querySelector('button'));
+let visible=!('IntersectionObserver' in window), hovering=false;
+function syncPreview(){
+ if(!visible||hovering||dialog.open||document.hidden||reduced()||navigator.connection?.saveData){preview.pause();return}
+ const clip=vertical[pos];
+ if(preview.getAttribute('src')!==clip.url){preview.poster=clip.poster;preview.src=clip.url}
+ preview.play().catch(()=>{});
+}
 previewDeck.addEventListener('mouseenter',()=>{hovering=true;syncPreview()});previewDeck.addEventListener('mouseleave',()=>{hovering=false;syncPreview()});dialog.addEventListener('close',syncPreview);document.querySelectorAll('.deck button').forEach(b=>b.addEventListener('click',()=>preview.pause()));document.addEventListener('visibilitychange',syncPreview);if('IntersectionObserver' in window)new IntersectionObserver(e=>{visible=e[0].isIntersecting;syncPreview()},{threshold:.2}).observe(previewDeck);syncPreview();
 const contact=document.createElement('div');contact.className='section-contact';contact.innerHTML='<p>Есть ролик для монтажа?</p><a href="https://t.me/endlesswave7" target="_blank" rel="noopener">Связаться</a>';document.querySelector('.showcase:not(.wide)').append(contact);
 
 function installContact(host,label){host.innerHTML=`<div class="contact-popup-wrap"><button type="button" class="cta contact-trigger" aria-expanded="false">${label}</button><div class="contact-popover" role="group" aria-label="Контакты Telegram" inert><button type="button" class="popup-x" aria-label="Закрыть">×</button><small>Telegram</small><b>@endlesswave7</b><div class="contact-actions"><a href="https://t.me/endlesswave7" target="_blank" rel="noopener">➤ Написать</a><button type="button" class="popup-copy">Скопировать</button></div></div></div>`;const wrap=host.firstElementChild,trigger=wrap.querySelector('.contact-trigger'),panel=wrap.querySelector('.contact-popover'),copy=wrap.querySelector('.popup-copy');function set(open){wrap.classList.toggle('open',open);trigger.setAttribute('aria-expanded',String(open));panel.inert=!open;if(open)copy.textContent='Скопировать'}trigger.onclick=()=>set(!wrap.classList.contains('open'));wrap.querySelector('.popup-x').onclick=()=>{set(false);trigger.focus()};document.addEventListener('click',e=>{if(!wrap.contains(e.target))set(false)});document.addEventListener('keydown',e=>{if(e.key==='Escape'&&wrap.classList.contains('open')){set(false);trigger.focus()}});copy.onclick=async()=>{try{await navigator.clipboard.writeText('@endlesswave7');copy.textContent='Скопировано'}catch{const r=document.createRange();r.selectNodeContents(panel.querySelector('b'));getSelection().removeAllRanges();getSelection().addRange(r);copy.textContent='⌘C / Ctrl+C'}}}
 const contactHost=document.createElement('div');contact.append(contactHost);contact.querySelector(':scope > a').remove();installContact(contactHost,'Связаться');
 
-const caseList = document.createElement('div');
-caseList.className = 'case-list';
-const caseNotes = [
-  [1, "Смонтировал получасовой выпуск «Влюбил в себя стримершу за 7 дней».", "Ян отличный монтажёр. Работает быстро и качественно. За эти же деньги найти кого-то лучше будет непросто, если вообще возможно. Если нужен монтаж — советую обращаться к нему."],
-  [0, "Монтаж для канала Минори.", "Мне нравится) У яна всё прекрасно с красивой графикой, всегда соблюдает и даже опережает дедлайны, при этом не приходится вносить правки."],
-  [4, "Один из моих выпусков для Oxy.", "Один из самых ответственных монтажёров, которых я встречал. Работу делает всегда вовремя и очень качественно, все нюансы ТЗ соблюдает, по возможности много добавляет от себя благодаря большой насмотренности."]
-];
-let stopCaseVideo = () => {};
-function bindInlinePreview(preview, index, name) {
-  preview.onclick = () => {
-    stopCaseVideo();
-    const player = document.createElement('iframe');
-    player.className = 'case-preview';
-    player.title = 'Выпуск для ' + name;
-    player.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
-    player.allowFullscreen = true;
-    player.referrerPolicy = 'strict-origin-when-cross-origin';
-    const source = new URL(landscape[index].embed);
-    source.searchParams.set('autoplay', '1');
-    if (source.hostname.includes('youtube')) source.searchParams.set('playsinline', '1');
-    player.src = source.href;
-    preview.replaceWith(player);
-    stopCaseVideo = () => { player.replaceWith(preview); stopCaseVideo = () => {}; };
-  };
-}
-const audiences = {0:'22 подписчика', 1:'11,9 тыс. подписчиков', 4:'385 подписчиков'};
-for (const [index, note, review] of caseNotes) {
-  const [name, url] = horizontalAuthors[index];
-  const row = document.createElement('article');
-  row.className = 'case-row';
-  const avatar = index === 4 ? base + 'img/ava-oxy.webp' :
-    document.querySelectorAll('.ew-avatar')[index === 0 ? 0 : 1].src;
-  row.innerHTML = `<div><a class="case-author" href="${url}" target="_blank" rel="noopener"><img src="${avatar}" alt="">${name}</a>
-    <button class="case-preview" aria-label="Смотреть выпуск для ${name}"><img loading="lazy" src="${landscape[index].poster}" alt=""><span aria-hidden="true">▶</span></button><div class="case-stats"><span>${audiences[index]}</span><span>${horizontalMeta[index].views} просмотров</span><a href="${landscape[index].url}" target="_blank" rel="noopener">На YouTube ↗</a></div></div>
-    <div><blockquote>«${review}»<cite>— ${name}</cite></blockquote><p>${note}</p></div>`;
-  const preview = row.querySelector('.case-preview');
-  bindInlinePreview(preview, index, name);
-  caseList.append(row);
-}
-const wideSection = document.querySelector('#work .showcase.wide');
-const originalScene = wideSection.querySelector('.scene');
-originalScene.style.display = 'none';
-originalScene.after(caseList);
-const allWorks = document.createElement('button');
-const moreGrid = document.createElement('div');
-moreGrid.id = 'more-works';
-moreGrid.hidden = true;
-landscape.forEach((item, index) => {
-  if (caseNotes.some(([featured]) => featured === index)) return;
-  const name = horizontalAuthors[index][0];
-  const tile = document.createElement('article');
-  const label = index === 7 ? item.name : name + ' · выпуск ' + (index + 1);
-  tile.innerHTML = `<button class="case-preview" aria-label="Смотреть: ${label}">${item.poster ? '<img loading="lazy" alt="" src="' + item.poster + '">' : ''}<span aria-hidden="true">▶</span><b>${label}</b></button>
-    <div class="case-stats"><span>${horizontalMeta[index].views} просмотров</span><a href="${item.url}" target="_blank" rel="noopener">Открыть отдельно ↗</a></div>`;
-  bindInlinePreview(tile.querySelector('button'), index, name);
-  moreGrid.append(tile);
-});
-allWorks.className = 'more-toggle';
-allWorks.textContent = 'Показать больше работ';
-allWorks.setAttribute('aria-controls', moreGrid.id);
-allWorks.setAttribute('aria-expanded', 'false');
-allWorks.onclick = () => {
-  const opening = moreGrid.hidden;
-  if (!opening && moreGrid.querySelector('iframe')) stopCaseVideo();
-  moreGrid.hidden = !opening;
-  allWorks.setAttribute('aria-expanded', String(opening));
-  allWorks.textContent = opening ? 'Свернуть' : 'Показать больше работ';
-};
-wideSection.append(allWorks, moreGrid);
 </script></html>
